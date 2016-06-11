@@ -23,10 +23,10 @@ If you have a Git client installed, you can clone the latest copy with this comm
 
 CodeGit:
 
-    $ git clone https://github.com/brewsterl/RealOTX7.72.git
+    $ git clone https://github.com/brewsterl/RealOTX-7.72.git
 			
 Source RealOTX 7.72 (OTX Server 2):
 
-    https://github.com/brewsterl/RealOTX7.72/archive/master.zip
+    https://github.com/brewsterl/RealOTX-7.72/archive/master.zip
 
 * Open up ..\sources\msvc\TheOTXServer.sln, change from "Debug" to "Release or Release GUI" and simply build the project.
