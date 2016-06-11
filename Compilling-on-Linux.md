@@ -10,7 +10,7 @@ Launch a terminal, and paste in the following commands:
 Compiling
 Download sources - Launch a terminal, and paste in this command:
            
-    git clone https://github.com/brewsterl/RealOTX7.72.git
+    git clone https://github.com/brewsterl/RealOTX-7.72.git
 
 Launch a terminal, and type this:
 Into Folder run:
